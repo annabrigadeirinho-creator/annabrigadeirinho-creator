@@ -2,7 +2,7 @@
 
 Criadora de projetos digitais e ilustrações, a explorar código e automação.
 
-## Destaques
+## Destaques 
 - **Cute Animals Coloring Book (KDP):** Projeto editorial de livro para colorir com foco em ilustrações acessíveis e organização visual.
 - **Portfólio:** [Google Sites](https://sites.google.com/view/ana-paula-soares-portfolio)
 
